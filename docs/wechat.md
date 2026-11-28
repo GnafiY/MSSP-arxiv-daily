@@ -123,7 +123,7 @@
 - 2026-10-26, **TIMUSE: Text-Initialized Masked Semantic Token Modeling for Universal Speech Enhancement**, Yiwei Guo et.al., Paper: [http://arxiv.org/abs/2610.34814](http://arxiv.org/abs/2610.34814)
 - 2026-11-01, **Q-BWE: Quantum Chaos-Informed Speech Bandwidth Extension**, Tarikul Islam Tamiti et.al., Paper: [http://arxiv.org/abs/2611.02250](http://arxiv.org/abs/2611.02250)
 - 2026-10-31, **Continual Residual Memory for Gradient-Free Test-Time Adaptation in Speech Enhancement**, Yijia Shan et.al., Paper: [http://arxiv.org/abs/2611.01023](http://arxiv.org/abs/2611.01023)
-- 2026-11-17, **Back to Mel: Learning to Bridge Fidelity and Perception in Generative Speech Enhancement**, Andong Li et.al., Paper: [http://arxiv.org/abs/2611.22628](http://arxiv.org/abs/2611.22628)
+- 2026-11-17, **Back to Mel: Learning to Bridge Fidelity and Perception in Generative Speech Enhancement**, Andong Li et.al., Paper: [http://arxiv.org/abs/2611.22628](http://arxiv.org/abs/2611.22628), Code: **[https://github.com/Andong-Li-speech/BAME](https://github.com/Andong-Li-speech/BAME)**
 - 2026-11-17, **Personalized Causal Low-Bitrate Coded Speech Restoration with Speaker Embeddings**, Eray Özgünay et.al., Paper: [http://arxiv.org/abs/2611.22620](http://arxiv.org/abs/2611.22620)
 - 2026-11-24, **GigaEdge Enhance: An SDK for Practical Streaming Speech Enhancement**, Artem Sokolov et.al., Paper: [http://arxiv.org/abs/2611.13243](http://arxiv.org/abs/2611.13243)
 - 2026-11-08, **Virtual-Flow: Virtual Microphone-based Speech Enhancement via Semi-supervised Flow Matching**, Dongheon Lee et.al., Paper: [http://arxiv.org/abs/2611.11130](http://arxiv.org/abs/2611.11130)
