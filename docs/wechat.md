@@ -46,7 +46,7 @@
 - 2026-09-20, **LiteCASS: A Lightweight End-to-End Network for Real-Time Stereo Cinematic Audio Source Separation**, Yuanxin Guo et.al., Paper: [http://arxiv.org/abs/2609.23453](http://arxiv.org/abs/2609.23453)
 - 2026-09-27, **Transformer-based Neural Beamforming for Real-Time Speech Enhancement on Smart Low-Power Hearable Devices**, Luca Bompani et.al., Paper: [http://arxiv.org/abs/2609.33755](http://arxiv.org/abs/2609.33755)
 - 2026-09-20, **RadarVox: Radar-Audio Multimodal Cocktail-Party Speech Separation with Speaker-Aware Cross-Modal Matching**, Yanlin Xu et.al., Paper: [http://arxiv.org/abs/2609.31708](http://arxiv.org/abs/2609.31708)
-- 2026-10-02, **GAANet: Global-guided Asymmetric Attention Network for Audio-Visual Speech Separation**, Zhiyuan Zhang et.al., Paper: [http://arxiv.org/abs/2610.02752](http://arxiv.org/abs/2610.02752), Code: **[https://github.com/redizzy/GAANet](https://github.com/redizzy/GAANet)**
+- 2026-10-02, **GAANet: Global-guided Asymmetric Attention Network for Audio-Visual Speech Separation**, Zhiyuan Zhang et.al., Paper: [http://arxiv.org/abs/2610.02752](http://arxiv.org/abs/2610.02752)
 - 2026-10-05, **Sample Dependence-Aware Blind Source Separation for Linear Causal Discovery**, Cihan Eralp Kumbasar et.al., Paper: [http://arxiv.org/abs/2610.06656](http://arxiv.org/abs/2610.06656)
 - 2026-10-05, **SEAL: Mixture-Closed Additive Reconstruction and Refinement-Aware Expert Routing for Efficient Speech Separation**, Shao-Chun Hu et.al., Paper: [http://arxiv.org/abs/2610.07047](http://arxiv.org/abs/2610.07047)
 - 2026-10-07, **A Study on Improving Multi-class Audio Source Separation Via Decoupled CLAP Query Optimization and an Automated Data Engine**, Amirhossein Hajavi et.al., Paper: [http://arxiv.org/abs/2610.10025](http://arxiv.org/abs/2610.10025)
@@ -54,7 +54,7 @@
 - 2026-10-12, **Spiking Neural Beamforming for Multichannel Speech Enhancement on the Edge**, Hanan Beit-On et.al., Paper: [http://arxiv.org/abs/2610.16430](http://arxiv.org/abs/2610.16430)
 - 2026-10-10, **Learning Where to Split: Dynamic Band Splitting for Audio Source Separation**, Bingzhe Zhang et.al., Paper: [http://arxiv.org/abs/2610.14993](http://arxiv.org/abs/2610.14993)
 - 2026-10-15, **CF-AVSS: A Coarse-to-Fine Audio-Visual Speech Separation Framework with Target-Speaker Refinement and Post-Fusion for Real-World AVSE Challenge**, Longjie Luo et.al., Paper: [http://arxiv.org/abs/2610.21773](http://arxiv.org/abs/2610.21773)
-- 2026-10-20, **SLM-SS: Token-Based Speech Separation with Speech Language Models**, Chenda Li et.al., Paper: [http://arxiv.org/abs/2610.27785](http://arxiv.org/abs/2610.27785), Code: **[https://github.com/Herobrinelth/SLM-SS-Inference](https://github.com/Herobrinelth/SLM-SS-Inference)**
+- 2026-10-20, **SLM-SS: Token-Based Speech Separation with Speech Language Models**, Chenda Li et.al., Paper: [http://arxiv.org/abs/2610.27785](http://arxiv.org/abs/2610.27785)
 - 2026-10-28, **SelectSep: Target-Selective Video Queries for Audio Source Separation**, Suyeon Lee et.al., Paper: [http://arxiv.org/abs/2610.38624](http://arxiv.org/abs/2610.38624)
 - 2026-11-17, **Distributed Blind Source Separation from Compressed Mixtures**, Amir Weiss et.al., Paper: [http://arxiv.org/abs/2611.23024](http://arxiv.org/abs/2611.23024)
 - 2026-11-15, **MOUSSE: Multilingual Overlapped Speech Separation with Predictive Uncertainty Estimation**, Su Yeon Shim et.al., Paper: [http://arxiv.org/abs/2611.19706](http://arxiv.org/abs/2611.19706)
@@ -123,7 +123,7 @@
 - 2026-10-26, **TIMUSE: Text-Initialized Masked Semantic Token Modeling for Universal Speech Enhancement**, Yiwei Guo et.al., Paper: [http://arxiv.org/abs/2610.34814](http://arxiv.org/abs/2610.34814)
 - 2026-11-01, **Q-BWE: Quantum Chaos-Informed Speech Bandwidth Extension**, Tarikul Islam Tamiti et.al., Paper: [http://arxiv.org/abs/2611.02250](http://arxiv.org/abs/2611.02250)
 - 2026-10-31, **Continual Residual Memory for Gradient-Free Test-Time Adaptation in Speech Enhancement**, Yijia Shan et.al., Paper: [http://arxiv.org/abs/2611.01023](http://arxiv.org/abs/2611.01023)
-- 2026-11-17, **Back to Mel: Learning to Bridge Fidelity and Perception in Generative Speech Enhancement**, Andong Li et.al., Paper: [http://arxiv.org/abs/2611.22628](http://arxiv.org/abs/2611.22628), Code: **[https://github.com/Andong-Li-speech/BAME](https://github.com/Andong-Li-speech/BAME)**
+- 2026-11-17, **Back to Mel: Learning to Bridge Fidelity and Perception in Generative Speech Enhancement**, Andong Li et.al., Paper: [http://arxiv.org/abs/2611.22628](http://arxiv.org/abs/2611.22628)
 - 2026-11-17, **Personalized Causal Low-Bitrate Coded Speech Restoration with Speaker Embeddings**, Eray Özgünay et.al., Paper: [http://arxiv.org/abs/2611.22620](http://arxiv.org/abs/2611.22620)
 - 2026-11-24, **GigaEdge Enhance: An SDK for Practical Streaming Speech Enhancement**, Artem Sokolov et.al., Paper: [http://arxiv.org/abs/2611.13243](http://arxiv.org/abs/2611.13243)
 - 2026-11-08, **Virtual-Flow: Virtual Microphone-based Speech Enhancement via Semi-supervised Flow Matching**, Dongheon Lee et.al., Paper: [http://arxiv.org/abs/2611.11130](http://arxiv.org/abs/2611.11130)
