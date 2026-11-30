@@ -1,6 +1,6 @@
 # MSSP Paper Skim
 
-## Updated on 2026.11.29
+## Updated on 2026.11.30
 > Usage instructions: [here](./docs/README.md)
 
 > Generated automatically from arXiv. Source: [https://github.com/GnafiY/MSSP-arxiv-daily](https://github.com/GnafiY/MSSP-arxiv-daily)
@@ -64,7 +64,7 @@
 |**2025-11-10**|**Speech Separation for Hearing-Impaired Children in the Classroom**|Feyisayo Olalere et.al.|[2511.07677](http://arxiv.org/abs/2511.07677)|null|
 |**2025-11-05**|**Neural Beamforming with Doppler-Aware Sparse Attention for High Mobility Environments**|Cemil Vahapoglu et.al.|[2511.03632](http://arxiv.org/abs/2511.03632)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## Speech Enhancement
 
@@ -72,7 +72,7 @@
 |---|---|---|---|---|
 |**2026-11-24**|**GigaEdge Enhance: An SDK for Practical Streaming Speech Enhancement**|Artem Sokolov et.al.|[2611.13243](http://arxiv.org/abs/2611.13243)|null|
 |**2026-11-24**|**Mask-Based Speech Enhancement for Spatial Audio: Effects of Signal Representation and Channel-Specific Masking**|Sheli Hendel et.al.|[2611.32910](http://arxiv.org/abs/2611.32910)|null|
-|**2026-11-17**|**Back to Mel: Learning to Bridge Fidelity and Perception in Generative Speech Enhancement**|Andong Li et.al.|[2611.22628](http://arxiv.org/abs/2611.22628)|null|
+|**2026-11-17**|**Back to Mel: Learning to Bridge Fidelity and Perception in Generative Speech Enhancement**|Andong Li et.al.|[2611.22628](http://arxiv.org/abs/2611.22628)|**[link](https://github.com/Andong-Li-speech/BAME)**|
 |**2026-11-17**|**Personalized Causal Low-Bitrate Coded Speech Restoration with Speaker Embeddings**|Eray Özgünay et.al.|[2611.22620](http://arxiv.org/abs/2611.22620)|null|
 |**2026-11-08**|**Virtual-Flow: Virtual Microphone-based Speech Enhancement via Semi-supervised Flow Matching**|Dongheon Lee et.al.|[2611.11130](http://arxiv.org/abs/2611.11130)|null|
 |**2026-11-07**|**BAmbiDrop: Array-Agnostic Speech Enhancement with Zero-Shot binaural Reproduction using Multi-center Ambisonics Encoding**|Michael Tatarjitzky et.al.|[2611.10561](http://arxiv.org/abs/2611.10561)|null|
@@ -137,12 +137,14 @@
 |**2026-08-21**|**μNet: Ultra-Low-Memory and Low-Complexity Speech Enhancement for Embedded Digital Signal Processors**|Shrishti Saha Shetu et.al.|[2608.21155](http://arxiv.org/abs/2608.21155)|null|
 |**2026-08-21**|**Grounded Decoding for Autoregressive Speech Enhancement via Adaptive Code-Space Grounding and Local LLM Refinement**|Hao Shi et.al.|[2609.04245](http://arxiv.org/abs/2609.04245)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## Speaker Diarization
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**Hierarchical Permutation Consistency Learning for Self-Conditioned End-to-End Speaker Diarization**|Bongsu Jung et.al.|[2611.37193](http://arxiv.org/abs/2611.37193)|null|
+|**2026-11-27**|**Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors**|Bongsu Jung et.al.|[2611.37187](http://arxiv.org/abs/2611.37187)|null|
 |**2026-11-24**|**Line-Level Singer Diarization in Multi-Member Pop Songs: A Benchmark, Lead-Vocal Isolation, and Song-Level Decoding**|Allen Ng et.al.|[2611.33247](http://arxiv.org/abs/2611.33247)|null|
 |**2026-11-17**|**Beyond Mimicry: Constrained Exploration with GRPO for Joint Multi-Talker ASR and Diarization under Unknown Speaker Counts**|Yunrui Cai et.al.|[2611.22627](http://arxiv.org/abs/2611.22627)|null|
 |**2026-11-16**|**Surprise-Gated Memory for Live Speaker Diarization**|Louis Mouchon et.al.|[2611.20819](http://arxiv.org/abs/2611.20819)|null|
@@ -199,7 +201,7 @@
 |**2026-02-26**|**Make It Hard to Hear, Easy to Learn: Long-Form Bengali ASR and Speaker Diarization via Extreme Augmentation and Perfect Alignment**|Sanjid Hasan et.al.|[2602.23070](http://arxiv.org/abs/2602.23070)|null|
 |**2026-02-26**|**A Holistic Framework for Robust Bangla ASR and Speaker Diarization with Optimized VAD and CTC Alignment**|Zarif Ishmam et.al.|[2602.22935](http://arxiv.org/abs/2602.22935)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## Multi-Talker ASR (Speaker-Attributed ASR)
 
@@ -236,7 +238,7 @@
 |**2025-10-04**|**Scaling Multi-Talker ASR with Speaker-Agnostic Activity Streams**|Xiluo He et.al.|[2510.03630](http://arxiv.org/abs/2510.03630)|null|
 |**2025-09-23**|**LOTUSDIS: A Thai far-field meeting corpus for robust conversational ASR**|Pattara Tipaksorn et.al.|[2509.18722](http://arxiv.org/abs/2509.18722)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## Target Speaker Extraction
 
@@ -255,7 +257,7 @@
 |**2026-10-23**|**Efficient Streaming Audio-Visual Target Speaker Extraction for Real-World Acoustic Scenes**|Wendi Sang et.al.|[2610.32749](http://arxiv.org/abs/2610.32749)|null|
 |**2026-10-23**|**MG-REPA: Multi-Granularity Representation Alignment for Generative Target Speaker Extraction**|Dohwan Kim et.al.|[2610.32161](http://arxiv.org/abs/2610.32161)|null|
 |**2026-10-23**|**NECTAR: Automatic Negative Clue Estimation via Centroid-Space Mapping for Target Speaker Extraction**|Hyungjun Yoo et.al.|[2610.32133](http://arxiv.org/abs/2610.32133)|null|
-|**2026-10-21**|**NeuroCodec: EEG-Guided Latent-Domain Generative Model for High-Fidelity Target Speaker Extraction**|Julian Silva et.al.|[2610.29815](http://arxiv.org/abs/2610.29815)|null|
+|**2026-10-21**|**NeuroCodec: EEG-Guided Latent-Domain Generative Model for High-Fidelity Target Speaker Extraction**|Julian Silva et.al.|[2610.29815](http://arxiv.org/abs/2610.29815)|**[link](https://github.com/JulianSilva2001/NeuroCodec-TSE)**|
 |**2026-10-21**|**MuseFlow-TSE: Music-Aware Target Speech Extraction via Cross-Source Band-Splitting and Data-to-Data Flow Matching**|Lu Ma et.al.|[2610.29119](http://arxiv.org/abs/2610.29119)|null|
 |**2026-10-16**|**PromptSep-Speaker: Generative Target Speaker Extraction via Multimodal Prompting and Semantic Alignment**|Yutong Wen et.al.|[2610.23066](http://arxiv.org/abs/2610.23066)|null|
 |**2026-10-12**|**What Makes Codec Tokens Effective for Target Speaker Extraction? A Semantic-Acoustic Disentanglement Perspective**|Wang Xiang et.al.|[2610.16858](http://arxiv.org/abs/2610.16858)|null|
@@ -287,5 +289,5 @@
 |**2026-03-23**|**VorTEX: Various overlap ratio for Target speech EXtraction**|Ro-hoon Oh et.al.|[2603.14803](http://arxiv.org/abs/2603.14803)|null|
 |**2026-03-17**|**HRTF-guided Binaural Target Speaker Extraction with Real-World Validation**|Yoav Ellinson et.al.|[2603.16668](http://arxiv.org/abs/2603.16668)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
