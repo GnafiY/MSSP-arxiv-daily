@@ -1,4 +1,4 @@
-> Updated on 2026.12.01
+> Updated on 2026.12.03
 > Usage instructions: [here](./README.md)
 
 > Generated automatically from arXiv. Source: [https://github.com/GnafiY/MSSP-arxiv-daily](https://github.com/GnafiY/MSSP-arxiv-daily)
@@ -59,8 +59,9 @@
 - 2026-11-17, **Distributed Blind Source Separation from Compressed Mixtures**, Amir Weiss et.al., Paper: [http://arxiv.org/abs/2611.23024](http://arxiv.org/abs/2611.23024)
 - 2026-11-15, **MOUSSE: Multilingual Overlapped Speech Separation with Predictive Uncertainty Estimation**, Su Yeon Shim et.al., Paper: [http://arxiv.org/abs/2611.19706](http://arxiv.org/abs/2611.19706)
 - 2026-11-06, **GTCRN-SS: Lightweight Causal Speech Separation with Residual Allocation and Reconstruction Refinement**, Shao-Chun Hu et.al., Paper: [http://arxiv.org/abs/2611.09358](http://arxiv.org/abs/2611.09358)
+- 2026-12-01, **Speaker Separation via Audio Language Modeling**, Luca A. Lanzendörfer et.al., Paper: [http://arxiv.org/abs/2612.01470](http://arxiv.org/abs/2612.01470)
 
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## Speech Enhancement
 
@@ -130,8 +131,11 @@
 - 2026-11-07, **BAmbiDrop: Array-Agnostic Speech Enhancement with Zero-Shot binaural Reproduction using Multi-center Ambisonics Encoding**, Michael Tatarjitzky et.al., Paper: [http://arxiv.org/abs/2611.10561](http://arxiv.org/abs/2611.10561)
 - 2026-11-05, **Design of a Speech Enhancement-Based Deep Semantic Autoencoder for Wireless Communications**, Xiaoling Han et.al., Paper: [http://arxiv.org/abs/2611.07361](http://arxiv.org/abs/2611.07361)
 - 2026-11-24, **Mask-Based Speech Enhancement for Spatial Audio: Effects of Signal Representation and Channel-Specific Masking**, Sheli Hendel et.al., Paper: [http://arxiv.org/abs/2611.32910](http://arxiv.org/abs/2611.32910)
+- 2026-11-30, **Miles Per Gallon: Efficiency Metrics & Preliminary Benchmarking Results for Very Efficient Low Latency Speech Enhancement**, Andrew J. R. Simpson et.al., Paper: [http://arxiv.org/abs/2611.40966](http://arxiv.org/abs/2611.40966)
+- 2026-12-01, **MaRFlow: Observation-Mediated and Recursive Multiplicative--Additive Velocity Factorization for Flow-Matching Speech Enhancement**, Adhiraj Banerjee et.al., Paper: [http://arxiv.org/abs/2611.39824](http://arxiv.org/abs/2611.39824)
+- 2026-11-28, **A Dynamic Knowledge Distillation Framework for Mitigating Spatial Ambiguity in Lightweight Dual-Channel Speech Enhancement**, Yifei Yang et.al., Paper: [http://arxiv.org/abs/2611.38961](http://arxiv.org/abs/2611.38961)
 
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## Speaker Diarization
 
@@ -192,8 +196,11 @@
 - 2026-11-24, **Line-Level Singer Diarization in Multi-Member Pop Songs: A Benchmark, Lead-Vocal Isolation, and Song-Level Decoding**, Allen Ng et.al., Paper: [http://arxiv.org/abs/2611.33247](http://arxiv.org/abs/2611.33247)
 - 2026-11-27, **Hierarchical Permutation Consistency Learning for Self-Conditioned End-to-End Speaker Diarization**, Bongsu Jung et.al., Paper: [http://arxiv.org/abs/2611.37193](http://arxiv.org/abs/2611.37193)
 - 2026-11-27, **Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors**, Bongsu Jung et.al., Paper: [http://arxiv.org/abs/2611.37187](http://arxiv.org/abs/2611.37187)
+- 2026-12-01, **Exploring Text-to-Speech as a Data Source for Speaker Diarization**, Sofia Kostandian et.al., Paper: [http://arxiv.org/abs/2612.01804](http://arxiv.org/abs/2612.01804)
+- 2026-12-01, **DLF-EEND: Dynamic Layer Fusion for End-to-End Speaker Diarization**, Bongsu Jung et.al., Paper: [http://arxiv.org/abs/2612.01778](http://arxiv.org/abs/2612.01778)
+- 2026-11-28, **VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization**, Allen Ng et.al., Paper: [http://arxiv.org/abs/2611.38813](http://arxiv.org/abs/2611.38813), Code: **[https://github.com/nagiflow/voicepalette](https://github.com/nagiflow/voicepalette)**
 
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## Multi-Talker ASR (Speaker-Attributed ASR)
 
@@ -228,7 +235,7 @@
 - 2026-11-12, **Structured Speaker Conditioning for Diarization-Guided Target-Speaker ASR**, Ruoyu Wang et.al., Paper: [http://arxiv.org/abs/2611.16371](http://arxiv.org/abs/2611.16371)
 - 2026-11-19, **Efficient Conversational Multi-Talker ASR with Predicted Speaker-Agnostic Activity Streams**, Xiluo He et.al., Paper: [http://arxiv.org/abs/2611.26796](http://arxiv.org/abs/2611.26796)
 
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## Target Speaker Extraction
 
@@ -276,6 +283,7 @@
 - 2026-11-09, **Textraction: Unified Text-Guided Speaker Extraction and Enhancement for Single- and Multi-Channel Audio**, Aviad Eisenberg et.al., Paper: [http://arxiv.org/abs/2611.12493](http://arxiv.org/abs/2611.12493)
 - 2026-11-06, **AISHELL8-FISHEYE: A Fisheye Audio-Visual Dataset for Target Speaker Extraction with Distortion-Aware Baselines**, Peijun Yang et.al., Paper: [http://arxiv.org/abs/2611.09368](http://arxiv.org/abs/2611.09368)
 - 2026-11-04, **Speaker-Consistent Grounding for Confusion-Resilient LLM-Based Target Speech Extraction**, Hanyu Meng et.al., Paper: [http://arxiv.org/abs/2611.06297](http://arxiv.org/abs/2611.06297)
+- 2026-12-02, **When Metric Becomes Target: Real-World Target Speaker Extraction with Pseudo-Label Self-Training**, Li Li et.al., Paper: [http://arxiv.org/abs/2612.03370](http://arxiv.org/abs/2612.03370)
 
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 

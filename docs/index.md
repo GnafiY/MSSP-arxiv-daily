@@ -4,7 +4,7 @@ layout: default
 
 # MSSP Paper Skim
 
-## Updated on 2026.12.01
+## Updated on 2026.12.03
 > Usage instructions: [here](./README.md)
 
 > Generated automatically from arXiv. Source: [https://github.com/GnafiY/MSSP-arxiv-daily](https://github.com/GnafiY/MSSP-arxiv-daily)
@@ -13,6 +13,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-01**|**Speaker Separation via Audio Language Modeling**|Luca A. Lanzendörfer et.al.|[2612.01470](http://arxiv.org/abs/2612.01470)|null|
 |**2026-11-17**|**Distributed Blind Source Separation from Compressed Mixtures**|Amir Weiss et.al.|[2611.23024](http://arxiv.org/abs/2611.23024)|null|
 |**2026-11-15**|**MOUSSE: Multilingual Overlapped Speech Separation with Predictive Uncertainty Estimation**|Su Yeon Shim et.al.|[2611.19706](http://arxiv.org/abs/2611.19706)|null|
 |**2026-11-06**|**GTCRN-SS: Lightweight Causal Speech Separation with Residual Allocation and Reconstruction Refinement**|Shao-Chun Hu et.al.|[2611.09358](http://arxiv.org/abs/2611.09358)|null|
@@ -61,6 +62,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-01**|**MaRFlow: Observation-Mediated and Recursive Multiplicative--Additive Velocity Factorization for Flow-Matching Speech Enhancement**|Adhiraj Banerjee et.al.|[2611.39824](http://arxiv.org/abs/2611.39824)|null|
+|**2026-11-30**|**Miles Per Gallon: Efficiency Metrics & Preliminary Benchmarking Results for Very Efficient Low Latency Speech Enhancement**|Andrew J. R. Simpson et.al.|[2611.40966](http://arxiv.org/abs/2611.40966)|null|
+|**2026-11-28**|**A Dynamic Knowledge Distillation Framework for Mitigating Spatial Ambiguity in Lightweight Dual-Channel Speech Enhancement**|Yifei Yang et.al.|[2611.38961](http://arxiv.org/abs/2611.38961)|null|
 |**2026-11-24**|**GigaEdge Enhance: An SDK for Practical Streaming Speech Enhancement**|Artem Sokolov et.al.|[2611.13243](http://arxiv.org/abs/2611.13243)|null|
 |**2026-11-24**|**Mask-Based Speech Enhancement for Spatial Audio: Effects of Signal Representation and Channel-Specific Masking**|Sheli Hendel et.al.|[2611.32910](http://arxiv.org/abs/2611.32910)|null|
 |**2026-11-17**|**Back to Mel: Learning to Bridge Fidelity and Perception in Generative Speech Enhancement**|Andong Li et.al.|[2611.22628](http://arxiv.org/abs/2611.22628)|null|
@@ -132,6 +136,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-01**|**Exploring Text-to-Speech as a Data Source for Speaker Diarization**|Sofia Kostandian et.al.|[2612.01804](http://arxiv.org/abs/2612.01804)|null|
+|**2026-12-01**|**DLF-EEND: Dynamic Layer Fusion for End-to-End Speaker Diarization**|Bongsu Jung et.al.|[2612.01778](http://arxiv.org/abs/2612.01778)|null|
+|**2026-11-28**|**VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization**|Allen Ng et.al.|[2611.38813](http://arxiv.org/abs/2611.38813)|**[link](https://github.com/nagiflow/voicepalette)**|
 |**2026-11-27**|**Hierarchical Permutation Consistency Learning for Self-Conditioned End-to-End Speaker Diarization**|Bongsu Jung et.al.|[2611.37193](http://arxiv.org/abs/2611.37193)|null|
 |**2026-11-27**|**Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors**|Bongsu Jung et.al.|[2611.37187](http://arxiv.org/abs/2611.37187)|null|
 |**2026-11-24**|**Line-Level Singer Diarization in Multi-Member Pop Songs: A Benchmark, Lead-Vocal Isolation, and Song-Level Decoding**|Allen Ng et.al.|[2611.33247](http://arxiv.org/abs/2611.33247)|null|
@@ -229,6 +236,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**When Metric Becomes Target: Real-World Target Speaker Extraction with Pseudo-Label Self-Training**|Li Li et.al.|[2612.03370](http://arxiv.org/abs/2612.03370)|null|
 |**2026-11-09**|**Textraction: Unified Text-Guided Speaker Extraction and Enhancement for Single- and Multi-Channel Audio**|Aviad Eisenberg et.al.|[2611.12493](http://arxiv.org/abs/2611.12493)|null|
 |**2026-11-06**|**AISHELL8-FISHEYE: A Fisheye Audio-Visual Dataset for Target Speaker Extraction with Distortion-Aware Baselines**|Peijun Yang et.al.|[2611.09368](http://arxiv.org/abs/2611.09368)|null|
 |**2026-11-04**|**Speaker-Consistent Grounding for Confusion-Resilient LLM-Based Target Speech Extraction**|Hanyu Meng et.al.|[2611.06297](http://arxiv.org/abs/2611.06297)|null|
