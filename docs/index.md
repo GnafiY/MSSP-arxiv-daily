@@ -4,7 +4,7 @@ layout: default
 
 # MSSP Paper Skim
 
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./README.md)
 
 > Generated automatically from arXiv. Source: [https://github.com/GnafiY/MSSP-arxiv-daily](https://github.com/GnafiY/MSSP-arxiv-daily)
@@ -276,7 +276,7 @@ layout: default
 |**2026-06-28**|**Position-Aware Target Speaker Extraction for Long-Form Multi-Party Conversations: A Diarization-Free Framework for ASR**|Yichi Wang et.al.|[2606.29497](http://arxiv.org/abs/2606.29497)|null|
 |**2026-06-23**|**Breaking Shortcut Learning for Cross-Trial EEG-Guided Target Speech Extraction via Two-Stage Training**|Wonchul Shin et.al.|[2606.24164](http://arxiv.org/abs/2606.24164)|null|
 |**2026-06-22**|**Mask2Flow-TSE: Two-Stage Target Speaker Extraction with Masking and Flow Matching**|Junwon Moon et.al.|[2603.12837](http://arxiv.org/abs/2603.12837)|null|
-|**2026-06-16**|**Plug-and-Steer: Decoupling Separation and Selection in Audio-Visual Target Speaker Extraction**|Doyeop Kwak et.al.|[2603.19697](http://arxiv.org/abs/2603.19697)|null|
+|**2026-06-16**|**Plug-and-Steer: Decoupling Separation and Selection in Audio-Visual Target Speaker Extraction**|Doyeop Kwak et.al.|[2603.19697](http://arxiv.org/abs/2603.19697)|**[link](https://github.com/kaistmm/Plug-and-Steer)**|
 |**2026-05-18**|**Flexible Multi-Channel Target Speaker Extraction Using Geometry-Conditioned Spatially Selective Non-linear Filters**|Jiatong Li et.al.|[2605.18442](http://arxiv.org/abs/2605.18442)|null|
 |**2026-05-15**|**IsoNet: Spatially-aware audio-visual target speech extraction in complex acoustic environments**|Dinanath Padhya et.al.|[2605.14736](http://arxiv.org/abs/2605.14736)|null|
 |**2026-04-09**|**EvoTSE: Evolving Enrollment for Target Speaker Extraction**|Zikai Liu et.al.|[2604.06810](http://arxiv.org/abs/2604.06810)|null|
