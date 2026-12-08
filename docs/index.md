@@ -62,12 +62,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**GigaEdge Enhance: An SDK for Practical Streaming Speech Enhancement**|Artem Sokolov et.al.|[2611.13243](http://arxiv.org/abs/2611.13243)|null|
 |**2026-12-04**|**Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses**|Yuval Bar Ilan et.al.|[2612.07338](http://arxiv.org/abs/2612.07338)|null|
 |**2026-12-01**|**MaRFlow: Observation-Mediated and Recursive Multiplicative--Additive Velocity Factorization for Flow-Matching Speech Enhancement**|Adhiraj Banerjee et.al.|[2611.39824](http://arxiv.org/abs/2611.39824)|null|
 |**2026-11-30**|**Miles Per Gallon: Efficiency Metrics & Preliminary Benchmarking Results for Very Efficient Low Latency Speech Enhancement**|Andrew J. R. Simpson et.al.|[2611.40966](http://arxiv.org/abs/2611.40966)|null|
 |**2026-11-28**|**A Dynamic Knowledge Distillation Framework for Mitigating Spatial Ambiguity in Lightweight Dual-Channel Speech Enhancement**|Yifei Yang et.al.|[2611.38961](http://arxiv.org/abs/2611.38961)|null|
-|**2026-11-24**|**GigaEdge Enhance: An SDK for Practical Streaming Speech Enhancement**|Artem Sokolov et.al.|[2611.13243](http://arxiv.org/abs/2611.13243)|null|
 |**2026-11-24**|**Mask-Based Speech Enhancement for Spatial Audio: Effects of Signal Representation and Channel-Specific Masking**|Sheli Hendel et.al.|[2611.32910](http://arxiv.org/abs/2611.32910)|null|
+|**2026-11-22**|**Do We Need Autoregression for Token-Based Speech Enhancement?**|Jingyi Li et.al.|[2612.08104](http://arxiv.org/abs/2612.08104)|null|
 |**2026-11-17**|**Back to Mel: Learning to Bridge Fidelity and Perception in Generative Speech Enhancement**|Andong Li et.al.|[2611.22628](http://arxiv.org/abs/2611.22628)|null|
 |**2026-11-17**|**Personalized Causal Low-Bitrate Coded Speech Restoration with Speaker Embeddings**|Eray Özgünay et.al.|[2611.22620](http://arxiv.org/abs/2611.22620)|null|
 |**2026-11-08**|**Virtual-Flow: Virtual Microphone-based Speech Enhancement via Semi-supervised Flow Matching**|Dongheon Lee et.al.|[2611.11130](http://arxiv.org/abs/2611.11130)|null|

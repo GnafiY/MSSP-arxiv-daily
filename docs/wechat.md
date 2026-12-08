@@ -126,7 +126,7 @@
 - 2026-10-31, **Continual Residual Memory for Gradient-Free Test-Time Adaptation in Speech Enhancement**, Yijia Shan et.al., Paper: [http://arxiv.org/abs/2611.01023](http://arxiv.org/abs/2611.01023)
 - 2026-11-17, **Back to Mel: Learning to Bridge Fidelity and Perception in Generative Speech Enhancement**, Andong Li et.al., Paper: [http://arxiv.org/abs/2611.22628](http://arxiv.org/abs/2611.22628)
 - 2026-11-17, **Personalized Causal Low-Bitrate Coded Speech Restoration with Speaker Embeddings**, Eray Özgünay et.al., Paper: [http://arxiv.org/abs/2611.22620](http://arxiv.org/abs/2611.22620)
-- 2026-11-24, **GigaEdge Enhance: An SDK for Practical Streaming Speech Enhancement**, Artem Sokolov et.al., Paper: [http://arxiv.org/abs/2611.13243](http://arxiv.org/abs/2611.13243)
+- 2026-12-07, **GigaEdge Enhance: An SDK for Practical Streaming Speech Enhancement**, Artem Sokolov et.al., Paper: [http://arxiv.org/abs/2611.13243](http://arxiv.org/abs/2611.13243)
 - 2026-11-08, **Virtual-Flow: Virtual Microphone-based Speech Enhancement via Semi-supervised Flow Matching**, Dongheon Lee et.al., Paper: [http://arxiv.org/abs/2611.11130](http://arxiv.org/abs/2611.11130)
 - 2026-11-07, **BAmbiDrop: Array-Agnostic Speech Enhancement with Zero-Shot binaural Reproduction using Multi-center Ambisonics Encoding**, Michael Tatarjitzky et.al., Paper: [http://arxiv.org/abs/2611.10561](http://arxiv.org/abs/2611.10561)
 - 2026-11-05, **Design of a Speech Enhancement-Based Deep Semantic Autoencoder for Wireless Communications**, Xiaoling Han et.al., Paper: [http://arxiv.org/abs/2611.07361](http://arxiv.org/abs/2611.07361)
@@ -135,6 +135,7 @@
 - 2026-12-01, **MaRFlow: Observation-Mediated and Recursive Multiplicative--Additive Velocity Factorization for Flow-Matching Speech Enhancement**, Adhiraj Banerjee et.al., Paper: [http://arxiv.org/abs/2611.39824](http://arxiv.org/abs/2611.39824)
 - 2026-11-28, **A Dynamic Knowledge Distillation Framework for Mitigating Spatial Ambiguity in Lightweight Dual-Channel Speech Enhancement**, Yifei Yang et.al., Paper: [http://arxiv.org/abs/2611.38961](http://arxiv.org/abs/2611.38961)
 - 2026-12-04, **Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses**, Yuval Bar Ilan et.al., Paper: [http://arxiv.org/abs/2612.07338](http://arxiv.org/abs/2612.07338)
+- 2026-11-22, **Do We Need Autoregression for Token-Based Speech Enhancement?**, Jingyi Li et.al., Paper: [http://arxiv.org/abs/2612.08104](http://arxiv.org/abs/2612.08104)
 
 <p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
 
