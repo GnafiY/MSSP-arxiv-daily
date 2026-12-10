@@ -1,4 +1,4 @@
-> Updated on 2026.12.08
+> Updated on 2026.12.10
 > Usage instructions: [here](./README.md)
 
 > Generated automatically from arXiv. Source: [https://github.com/GnafiY/MSSP-arxiv-daily](https://github.com/GnafiY/MSSP-arxiv-daily)
@@ -61,7 +61,7 @@
 - 2026-11-06, **GTCRN-SS: Lightweight Causal Speech Separation with Residual Allocation and Reconstruction Refinement**, Shao-Chun Hu et.al., Paper: [http://arxiv.org/abs/2611.09358](http://arxiv.org/abs/2611.09358)
 - 2026-12-01, **Speaker Separation via Audio Language Modeling**, Luca A. Lanzendörfer et.al., Paper: [http://arxiv.org/abs/2612.01470](http://arxiv.org/abs/2612.01470)
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## Speech Enhancement
 
@@ -137,7 +137,7 @@
 - 2026-12-04, **Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses**, Yuval Bar Ilan et.al., Paper: [http://arxiv.org/abs/2612.07338](http://arxiv.org/abs/2612.07338)
 - 2026-11-22, **Do We Need Autoregression for Token-Based Speech Enhancement?**, Jingyi Li et.al., Paper: [http://arxiv.org/abs/2612.08104](http://arxiv.org/abs/2612.08104)
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## Speaker Diarization
 
@@ -202,7 +202,7 @@
 - 2026-12-01, **DLF-EEND: Dynamic Layer Fusion for End-to-End Speaker Diarization**, Bongsu Jung et.al., Paper: [http://arxiv.org/abs/2612.01778](http://arxiv.org/abs/2612.01778)
 - 2026-11-28, **VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization**, Allen Ng et.al., Paper: [http://arxiv.org/abs/2611.38813](http://arxiv.org/abs/2611.38813)
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## Multi-Talker ASR (Speaker-Attributed ASR)
 
@@ -237,7 +237,7 @@
 - 2026-11-12, **Structured Speaker Conditioning for Diarization-Guided Target-Speaker ASR**, Ruoyu Wang et.al., Paper: [http://arxiv.org/abs/2611.16371](http://arxiv.org/abs/2611.16371)
 - 2026-11-19, **Efficient Conversational Multi-Talker ASR with Predicted Speaker-Agnostic Activity Streams**, Xiluo He et.al., Paper: [http://arxiv.org/abs/2611.26796](http://arxiv.org/abs/2611.26796)
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## Target Speaker Extraction
 
@@ -288,5 +288,5 @@
 - 2026-12-02, **When Metric Becomes Target: Real-World Target Speaker Extraction with Pseudo-Label Self-Training**, Li Li et.al., Paper: [http://arxiv.org/abs/2612.03370](http://arxiv.org/abs/2612.03370)
 - 2026-12-03, **Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning**, Xu Li et.al., Paper: [http://arxiv.org/abs/2612.05293](http://arxiv.org/abs/2612.05293)
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
