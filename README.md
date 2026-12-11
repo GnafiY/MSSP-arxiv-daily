@@ -1,6 +1,6 @@
 # MSSP Paper Skim
 
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md)
 
 > Generated automatically from arXiv. Source: [https://github.com/GnafiY/MSSP-arxiv-daily](https://github.com/GnafiY/MSSP-arxiv-daily)
@@ -20,6 +20,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**IntentSep: Semantic Intent-Guided Speech Separation with Contrastive Alignment**|Sk Ahammad Fahad et.al.|[2612.14316](http://arxiv.org/abs/2612.14316)|null|
 |**2026-12-01**|**Speaker Separation via Audio Language Modeling**|Luca A. Lanzendörfer et.al.|[2612.01470](http://arxiv.org/abs/2612.01470)|null|
 |**2026-11-17**|**Distributed Blind Source Separation from Compressed Mixtures**|Amir Weiss et.al.|[2611.23024](http://arxiv.org/abs/2611.23024)|null|
 |**2026-11-15**|**MOUSSE: Multilingual Overlapped Speech Separation with Predictive Uncertainty Estimation**|Su Yeon Shim et.al.|[2611.19706](http://arxiv.org/abs/2611.19706)|null|
@@ -65,12 +66,13 @@
 |**2025-11-10**|**Speech Separation for Hearing-Impaired Children in the Classroom**|Feyisayo Olalere et.al.|[2511.07677](http://arxiv.org/abs/2511.07677)|null|
 |**2025-11-05**|**Neural Beamforming with Doppler-Aware Sparse Attention for High Mobility Environments**|Cemil Vahapoglu et.al.|[2511.03632](http://arxiv.org/abs/2511.03632)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Speech Enhancement
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**A Wavelet-Domain Multichannel Noise Suppression Framework for Distributed Acoustic Sensing**|Jiawei Luo et.al.|[2612.14498](http://arxiv.org/abs/2612.14498)|null|
 |**2026-12-07**|**GigaEdge Enhance: An SDK for Practical Streaming Speech Enhancement**|Artem Sokolov et.al.|[2611.13243](http://arxiv.org/abs/2611.13243)|null|
 |**2026-12-04**|**Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses**|Yuval Bar Ilan et.al.|[2612.07338](http://arxiv.org/abs/2612.07338)|null|
 |**2026-12-01**|**MaRFlow: Observation-Mediated and Recursive Multiplicative--Additive Velocity Factorization for Flow-Matching Speech Enhancement**|Adhiraj Banerjee et.al.|[2611.39824](http://arxiv.org/abs/2611.39824)|null|
@@ -143,7 +145,7 @@
 |**2026-08-21**|**μNet: Ultra-Low-Memory and Low-Complexity Speech Enhancement for Embedded Digital Signal Processors**|Shrishti Saha Shetu et.al.|[2608.21155](http://arxiv.org/abs/2608.21155)|null|
 |**2026-08-21**|**Grounded Decoding for Autoregressive Speech Enhancement via Adaptive Code-Space Grounding and Local LLM Refinement**|Hao Shi et.al.|[2609.04245](http://arxiv.org/abs/2609.04245)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Speaker Diarization
 
@@ -210,12 +212,13 @@
 |**2026-02-26**|**Make It Hard to Hear, Easy to Learn: Long-Form Bengali ASR and Speaker Diarization via Extreme Augmentation and Perfect Alignment**|Sanjid Hasan et.al.|[2602.23070](http://arxiv.org/abs/2602.23070)|null|
 |**2026-02-26**|**A Holistic Framework for Robust Bangla ASR and Speaker Diarization with Optimized VAD and CTC Alignment**|Zarif Ishmam et.al.|[2602.22935](http://arxiv.org/abs/2602.22935)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Multi-Talker ASR (Speaker-Attributed ASR)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention**|Yushi Wang et.al.|[2612.17066](http://arxiv.org/abs/2612.17066)|null|
 |**2026-11-19**|**Efficient Conversational Multi-Talker ASR with Predicted Speaker-Agnostic Activity Streams**|Xiluo He et.al.|[2611.26796](http://arxiv.org/abs/2611.26796)|null|
 |**2026-11-17**|**Beyond Mimicry: Constrained Exploration with GRPO for Joint Multi-Talker ASR and Diarization under Unknown Speaker Counts**|Yunrui Cai et.al.|[2611.22627](http://arxiv.org/abs/2611.22627)|null|
 |**2026-11-14**|**Low-Latency LLM-Based Streaming Multi-Talker ASR with Verifiable Rewards**|Jing Pan et.al.|[2611.19136](http://arxiv.org/abs/2611.19136)|null|
@@ -247,12 +250,13 @@
 |**2025-10-04**|**Scaling Multi-Talker ASR with Speaker-Agnostic Activity Streams**|Xiluo He et.al.|[2510.03630](http://arxiv.org/abs/2510.03630)|null|
 |**2025-09-23**|**LOTUSDIS: A Thai far-field meeting corpus for robust conversational ASR**|Pattara Tipaksorn et.al.|[2509.18722](http://arxiv.org/abs/2509.18722)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Target Speaker Extraction
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration**|Wataru Nakata et.al.|[2612.16446](http://arxiv.org/abs/2612.16446)|null|
 |**2026-12-03**|**Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning**|Xu Li et.al.|[2612.05293](http://arxiv.org/abs/2612.05293)|null|
 |**2026-12-02**|**When Metric Becomes Target: Real-World Target Speaker Extraction with Pseudo-Label Self-Training**|Li Li et.al.|[2612.03370](http://arxiv.org/abs/2612.03370)|null|
 |**2026-11-09**|**Textraction: Unified Text-Guided Speaker Extraction and Enhancement for Single- and Multi-Channel Audio**|Aviad Eisenberg et.al.|[2611.12493](http://arxiv.org/abs/2611.12493)|null|
@@ -300,5 +304,5 @@
 |**2026-03-23**|**VorTEX: Various overlap ratio for Target speech EXtraction**|Ro-hoon Oh et.al.|[2603.14803](http://arxiv.org/abs/2603.14803)|null|
 |**2026-03-17**|**HRTF-guided Binaural Target Speaker Extraction with Real-World Validation**|Yoav Ellinson et.al.|[2603.16668](http://arxiv.org/abs/2603.16668)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
