@@ -1,4 +1,4 @@
-> Updated on 2026.12.13
+> Updated on 2026.12.14
 > Usage instructions: [here](./README.md)
 
 > Generated automatically from arXiv. Source: [https://github.com/GnafiY/MSSP-arxiv-daily](https://github.com/GnafiY/MSSP-arxiv-daily)
@@ -61,8 +61,9 @@
 - 2026-11-06, **GTCRN-SS: Lightweight Causal Speech Separation with Residual Allocation and Reconstruction Refinement**, Shao-Chun Hu et.al., Paper: [http://arxiv.org/abs/2611.09358](http://arxiv.org/abs/2611.09358)
 - 2026-12-01, **Speaker Separation via Audio Language Modeling**, Luca A. Lanzendörfer et.al., Paper: [http://arxiv.org/abs/2612.01470](http://arxiv.org/abs/2612.01470)
 - 2026-12-09, **IntentSep: Semantic Intent-Guided Speech Separation with Contrastive Alignment**, Sk Ahammad Fahad et.al., Paper: [http://arxiv.org/abs/2612.14316](http://arxiv.org/abs/2612.14316)
+- 2026-12-11, **Evaluating Cross-Lingual Transfer of Pretrained Speech Separation Models to Bengali Using the BanglaMix-v1 Dataset**, Saim Ahmed Emon et.al., Paper: [http://arxiv.org/abs/2612.18206](http://arxiv.org/abs/2612.18206)
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
 ## Speech Enhancement
 
@@ -139,7 +140,7 @@
 - 2026-11-22, **Do We Need Autoregression for Token-Based Speech Enhancement?**, Jingyi Li et.al., Paper: [http://arxiv.org/abs/2612.08104](http://arxiv.org/abs/2612.08104)
 - 2026-12-09, **A Wavelet-Domain Multichannel Noise Suppression Framework for Distributed Acoustic Sensing**, Jiawei Luo et.al., Paper: [http://arxiv.org/abs/2612.14498](http://arxiv.org/abs/2612.14498)
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
 ## Speaker Diarization
 
@@ -204,7 +205,7 @@
 - 2026-12-01, **DLF-EEND: Dynamic Layer Fusion for End-to-End Speaker Diarization**, Bongsu Jung et.al., Paper: [http://arxiv.org/abs/2612.01778](http://arxiv.org/abs/2612.01778)
 - 2026-11-28, **VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization**, Allen Ng et.al., Paper: [http://arxiv.org/abs/2611.38813](http://arxiv.org/abs/2611.38813)
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
 ## Multi-Talker ASR (Speaker-Attributed ASR)
 
@@ -240,7 +241,7 @@
 - 2026-11-19, **Efficient Conversational Multi-Talker ASR with Predicted Speaker-Agnostic Activity Streams**, Xiluo He et.al., Paper: [http://arxiv.org/abs/2611.26796](http://arxiv.org/abs/2611.26796)
 - 2026-12-10, **Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention**, Yushi Wang et.al., Paper: [http://arxiv.org/abs/2612.17066](http://arxiv.org/abs/2612.17066)
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
 ## Target Speaker Extraction
 
@@ -291,6 +292,8 @@
 - 2026-12-02, **When Metric Becomes Target: Real-World Target Speaker Extraction with Pseudo-Label Self-Training**, Li Li et.al., Paper: [http://arxiv.org/abs/2612.03370](http://arxiv.org/abs/2612.03370)
 - 2026-12-03, **Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning**, Xu Li et.al., Paper: [http://arxiv.org/abs/2612.05293](http://arxiv.org/abs/2612.05293)
 - 2026-12-10, **MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration**, Wataru Nakata et.al., Paper: [http://arxiv.org/abs/2612.16446](http://arxiv.org/abs/2612.16446)
+- 2026-12-11, **Active Listening: Learning to Move for Embodied Target Speech Extraction**, Yuanhang Qian et.al., Paper: [http://arxiv.org/abs/2612.18140](http://arxiv.org/abs/2612.18140)
+- 2026-12-11, **Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment**, Tongtao Ling et.al., Paper: [http://arxiv.org/abs/2612.18019](http://arxiv.org/abs/2612.18019)
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 

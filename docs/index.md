@@ -4,7 +4,7 @@ layout: default
 
 # MSSP Paper Skim
 
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 > Usage instructions: [here](./README.md)
 
 > Generated automatically from arXiv. Source: [https://github.com/GnafiY/MSSP-arxiv-daily](https://github.com/GnafiY/MSSP-arxiv-daily)
@@ -13,6 +13,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Evaluating Cross-Lingual Transfer of Pretrained Speech Separation Models to Bengali Using the BanglaMix-v1 Dataset**|Saim Ahmed Emon et.al.|[2612.18206](http://arxiv.org/abs/2612.18206)|null|
 |**2026-12-09**|**IntentSep: Semantic Intent-Guided Speech Separation with Contrastive Alignment**|Sk Ahammad Fahad et.al.|[2612.14316](http://arxiv.org/abs/2612.14316)|null|
 |**2026-12-01**|**Speaker Separation via Audio Language Modeling**|Luca A. Lanzendörfer et.al.|[2612.01470](http://arxiv.org/abs/2612.01470)|null|
 |**2026-11-17**|**Distributed Blind Source Separation from Compressed Mixtures**|Amir Weiss et.al.|[2611.23024](http://arxiv.org/abs/2611.23024)|null|
@@ -241,6 +242,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Active Listening: Learning to Move for Embodied Target Speech Extraction**|Yuanhang Qian et.al.|[2612.18140](http://arxiv.org/abs/2612.18140)|null|
+|**2026-12-11**|**Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment**|Tongtao Ling et.al.|[2612.18019](http://arxiv.org/abs/2612.18019)|null|
 |**2026-12-10**|**MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration**|Wataru Nakata et.al.|[2612.16446](http://arxiv.org/abs/2612.16446)|null|
 |**2026-12-03**|**Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning**|Xu Li et.al.|[2612.05293](http://arxiv.org/abs/2612.05293)|null|
 |**2026-12-02**|**When Metric Becomes Target: Real-World Target Speaker Extraction with Pseudo-Label Self-Training**|Li Li et.al.|[2612.03370](http://arxiv.org/abs/2612.03370)|null|
