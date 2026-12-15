@@ -62,6 +62,7 @@
 - 2026-12-01, **Speaker Separation via Audio Language Modeling**, Luca A. Lanzendörfer et.al., Paper: [http://arxiv.org/abs/2612.01470](http://arxiv.org/abs/2612.01470)
 - 2026-12-09, **IntentSep: Semantic Intent-Guided Speech Separation with Contrastive Alignment**, Sk Ahammad Fahad et.al., Paper: [http://arxiv.org/abs/2612.14316](http://arxiv.org/abs/2612.14316)
 - 2026-12-11, **Evaluating Cross-Lingual Transfer of Pretrained Speech Separation Models to Bengali Using the BanglaMix-v1 Dataset**, Saim Ahmed Emon et.al., Paper: [http://arxiv.org/abs/2612.18206](http://arxiv.org/abs/2612.18206)
+- 2026-12-14, **Comparative Study and Analysis of Language-Queried Audio Source Separation Methods and Metrics**, Julian Miguel von Aspern et.al., Paper: [http://arxiv.org/abs/2612.22063](http://arxiv.org/abs/2612.22063)
 
 <p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
@@ -139,6 +140,7 @@
 - 2026-12-04, **Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses**, Yuval Bar Ilan et.al., Paper: [http://arxiv.org/abs/2612.07338](http://arxiv.org/abs/2612.07338)
 - 2026-11-22, **Do We Need Autoregression for Token-Based Speech Enhancement?**, Jingyi Li et.al., Paper: [http://arxiv.org/abs/2612.08104](http://arxiv.org/abs/2612.08104)
 - 2026-12-09, **A Wavelet-Domain Multichannel Noise Suppression Framework for Distributed Acoustic Sensing**, Jiawei Luo et.al., Paper: [http://arxiv.org/abs/2612.14498](http://arxiv.org/abs/2612.14498)
+- 2026-12-13, **RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement**, Jiadong Zhao et.al., Paper: [http://arxiv.org/abs/2612.20486](http://arxiv.org/abs/2612.20486)
 
 <p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
@@ -276,7 +278,7 @@
 - 2026-10-16, **PromptSep-Speaker: Generative Target Speaker Extraction via Multimodal Prompting and Semantic Alignment**, Yutong Wen et.al., Paper: [http://arxiv.org/abs/2610.23066](http://arxiv.org/abs/2610.23066)
 - 2026-10-21, **NeuroCodec: EEG-Guided Latent-Domain Generative Model for High-Fidelity Target Speaker Extraction**, Julian Silva et.al., Paper: [http://arxiv.org/abs/2610.29815](http://arxiv.org/abs/2610.29815)
 - 2026-10-31, **Geometry-Conditioned Target Speaker Extraction based on spatial features incorporating acoustic propagation principles**, Jiatong Li et.al., Paper: [http://arxiv.org/abs/2610.29778](http://arxiv.org/abs/2610.29778)
-- 2026-10-21, **MuseFlow-TSE: Music-Aware Target Speech Extraction via Cross-Source Band-Splitting and Data-to-Data Flow Matching**, Lu Ma et.al., Paper: [http://arxiv.org/abs/2610.29119](http://arxiv.org/abs/2610.29119)
+- 2026-12-14, **MuseFlow-TSE: Music-Aware Target Speech Extraction via Cross-Source Band-Splitting and Data-to-Data Flow Matching**, Lu Ma et.al., Paper: [http://arxiv.org/abs/2610.29119](http://arxiv.org/abs/2610.29119)
 - 2026-10-23, **Efficient Streaming Audio-Visual Target Speaker Extraction for Real-World Acoustic Scenes**, Wendi Sang et.al., Paper: [http://arxiv.org/abs/2610.32749](http://arxiv.org/abs/2610.32749)
 - 2026-10-23, **MG-REPA: Multi-Granularity Representation Alignment for Generative Target Speaker Extraction**, Dohwan Kim et.al., Paper: [http://arxiv.org/abs/2610.32161](http://arxiv.org/abs/2610.32161)
 - 2026-10-23, **NECTAR: Automatic Negative Clue Estimation via Centroid-Space Mapping for Target Speaker Extraction**, Hyungjun Yoo et.al., Paper: [http://arxiv.org/abs/2610.32133](http://arxiv.org/abs/2610.32133)
