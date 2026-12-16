@@ -4,7 +4,7 @@ layout: default
 
 # MSSP Paper Skim
 
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 > Usage instructions: [here](./README.md)
 
 > Generated automatically from arXiv. Source: [https://github.com/GnafiY/MSSP-arxiv-daily](https://github.com/GnafiY/MSSP-arxiv-daily)
@@ -208,6 +208,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Note to Self: Grounded Entity Memory for Conversational ASR**|Shanil Puri et.al.|[2612.23471](http://arxiv.org/abs/2612.23471)|null|
 |**2026-12-10**|**Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention**|Yushi Wang et.al.|[2612.17066](http://arxiv.org/abs/2612.17066)|null|
 |**2026-11-19**|**Efficient Conversational Multi-Talker ASR with Predicted Speaker-Agnostic Activity Streams**|Xiluo He et.al.|[2611.26796](http://arxiv.org/abs/2611.26796)|null|
 |**2026-11-17**|**Beyond Mimicry: Constrained Exploration with GRPO for Joint Multi-Talker ASR and Diarization under Unknown Speaker Counts**|Yunrui Cai et.al.|[2611.22627](http://arxiv.org/abs/2611.22627)|null|
@@ -244,8 +245,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Active Listening: Learning to Move for Embodied Target Speech Extraction**|Yuanhang Qian et.al.|[2612.18140](http://arxiv.org/abs/2612.18140)|null|
 |**2026-12-14**|**MuseFlow-TSE: Music-Aware Target Speech Extraction via Cross-Source Band-Splitting and Data-to-Data Flow Matching**|Lu Ma et.al.|[2610.29119](http://arxiv.org/abs/2610.29119)|null|
-|**2026-12-11**|**Active Listening: Learning to Move for Embodied Target Speech Extraction**|Yuanhang Qian et.al.|[2612.18140](http://arxiv.org/abs/2612.18140)|null|
 |**2026-12-11**|**Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment**|Tongtao Ling et.al.|[2612.18019](http://arxiv.org/abs/2612.18019)|null|
 |**2026-12-10**|**MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration**|Wataru Nakata et.al.|[2612.16446](http://arxiv.org/abs/2612.16446)|null|
 |**2026-12-03**|**Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning**|Xu Li et.al.|[2612.05293](http://arxiv.org/abs/2612.05293)|null|

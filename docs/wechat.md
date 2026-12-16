@@ -1,4 +1,4 @@
-> Updated on 2026.12.15
+> Updated on 2026.12.16
 > Usage instructions: [here](./README.md)
 
 > Generated automatically from arXiv. Source: [https://github.com/GnafiY/MSSP-arxiv-daily](https://github.com/GnafiY/MSSP-arxiv-daily)
@@ -64,7 +64,7 @@
 - 2026-12-11, **Evaluating Cross-Lingual Transfer of Pretrained Speech Separation Models to Bengali Using the BanglaMix-v1 Dataset**, Saim Ahmed Emon et.al., Paper: [http://arxiv.org/abs/2612.18206](http://arxiv.org/abs/2612.18206)
 - 2026-12-14, **Comparative Study and Analysis of Language-Queried Audio Source Separation Methods and Metrics**, Julian Miguel von Aspern et.al., Paper: [http://arxiv.org/abs/2612.22063](http://arxiv.org/abs/2612.22063)
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
 ## Speech Enhancement
 
@@ -142,7 +142,7 @@
 - 2026-12-09, **A Wavelet-Domain Multichannel Noise Suppression Framework for Distributed Acoustic Sensing**, Jiawei Luo et.al., Paper: [http://arxiv.org/abs/2612.14498](http://arxiv.org/abs/2612.14498)
 - 2026-12-13, **RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement**, Jiadong Zhao et.al., Paper: [http://arxiv.org/abs/2612.20486](http://arxiv.org/abs/2612.20486)
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
 ## Speaker Diarization
 
@@ -207,7 +207,7 @@
 - 2026-12-01, **DLF-EEND: Dynamic Layer Fusion for End-to-End Speaker Diarization**, Bongsu Jung et.al., Paper: [http://arxiv.org/abs/2612.01778](http://arxiv.org/abs/2612.01778)
 - 2026-11-28, **VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization**, Allen Ng et.al., Paper: [http://arxiv.org/abs/2611.38813](http://arxiv.org/abs/2611.38813)
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
 ## Multi-Talker ASR (Speaker-Attributed ASR)
 
@@ -242,8 +242,9 @@
 - 2026-11-12, **Structured Speaker Conditioning for Diarization-Guided Target-Speaker ASR**, Ruoyu Wang et.al., Paper: [http://arxiv.org/abs/2611.16371](http://arxiv.org/abs/2611.16371)
 - 2026-11-19, **Efficient Conversational Multi-Talker ASR with Predicted Speaker-Agnostic Activity Streams**, Xiluo He et.al., Paper: [http://arxiv.org/abs/2611.26796](http://arxiv.org/abs/2611.26796)
 - 2026-12-10, **Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention**, Yushi Wang et.al., Paper: [http://arxiv.org/abs/2612.17066](http://arxiv.org/abs/2612.17066)
+- 2026-12-15, **Note to Self: Grounded Entity Memory for Conversational ASR**, Shanil Puri et.al., Paper: [http://arxiv.org/abs/2612.23471](http://arxiv.org/abs/2612.23471)
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
 ## Target Speaker Extraction
 
@@ -294,8 +295,8 @@
 - 2026-12-02, **When Metric Becomes Target: Real-World Target Speaker Extraction with Pseudo-Label Self-Training**, Li Li et.al., Paper: [http://arxiv.org/abs/2612.03370](http://arxiv.org/abs/2612.03370)
 - 2026-12-03, **Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning**, Xu Li et.al., Paper: [http://arxiv.org/abs/2612.05293](http://arxiv.org/abs/2612.05293)
 - 2026-12-10, **MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration**, Wataru Nakata et.al., Paper: [http://arxiv.org/abs/2612.16446](http://arxiv.org/abs/2612.16446)
-- 2026-12-11, **Active Listening: Learning to Move for Embodied Target Speech Extraction**, Yuanhang Qian et.al., Paper: [http://arxiv.org/abs/2612.18140](http://arxiv.org/abs/2612.18140)
+- 2026-12-15, **Active Listening: Learning to Move for Embodied Target Speech Extraction**, Yuanhang Qian et.al., Paper: [http://arxiv.org/abs/2612.18140](http://arxiv.org/abs/2612.18140)
 - 2026-12-11, **Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment**, Tongtao Ling et.al., Paper: [http://arxiv.org/abs/2612.18019](http://arxiv.org/abs/2612.18019)
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
