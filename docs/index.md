@@ -4,7 +4,7 @@ layout: default
 
 # MSSP Paper Skim
 
-## Updated on 2026.12.16
+## Updated on 2026.12.17
 > Usage instructions: [here](./README.md)
 
 > Generated automatically from arXiv. Source: [https://github.com/GnafiY/MSSP-arxiv-daily](https://github.com/GnafiY/MSSP-arxiv-daily)
@@ -13,6 +13,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Adaptive Whitening for Online Independent Vector Analysis in Blind Speech Separation Scenarios**|Idriss Merah et.al.|[2612.26447](http://arxiv.org/abs/2612.26447)|null|
 |**2026-12-14**|**Comparative Study and Analysis of Language-Queried Audio Source Separation Methods and Metrics**|Julian Miguel von Aspern et.al.|[2612.22063](http://arxiv.org/abs/2612.22063)|null|
 |**2026-12-11**|**Evaluating Cross-Lingual Transfer of Pretrained Speech Separation Models to Bengali Using the BanglaMix-v1 Dataset**|Saim Ahmed Emon et.al.|[2612.18206](http://arxiv.org/abs/2612.18206)|null|
 |**2026-12-09**|**IntentSep: Semantic Intent-Guided Speech Separation with Contrastive Alignment**|Sk Ahammad Fahad et.al.|[2612.14316](http://arxiv.org/abs/2612.14316)|null|
