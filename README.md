@@ -1,6 +1,6 @@
 # MSSP Paper Skim
 
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 > Usage instructions: [here](./docs/README.md)
 
 > Generated automatically from arXiv. Source: [https://github.com/GnafiY/MSSP-arxiv-daily](https://github.com/GnafiY/MSSP-arxiv-daily)
@@ -69,7 +69,7 @@
 |**2025-11-10**|**Speech Separation for Hearing-Impaired Children in the Classroom**|Feyisayo Olalere et.al.|[2511.07677](http://arxiv.org/abs/2511.07677)|null|
 |**2025-11-05**|**Neural Beamforming with Doppler-Aware Sparse Attention for High Mobility Environments**|Cemil Vahapoglu et.al.|[2511.03632](http://arxiv.org/abs/2511.03632)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 ## Speech Enhancement
 
@@ -149,15 +149,16 @@
 |**2026-08-21**|**μNet: Ultra-Low-Memory and Low-Complexity Speech Enhancement for Embedded Digital Signal Processors**|Shrishti Saha Shetu et.al.|[2608.21155](http://arxiv.org/abs/2608.21155)|null|
 |**2026-08-21**|**Grounded Decoding for Autoregressive Speech Enhancement via Adaptive Code-Space Grounding and Local LLM Refinement**|Hao Shi et.al.|[2609.04245](http://arxiv.org/abs/2609.04245)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 ## Speaker Diarization
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**Structured Speaker Conditioning for Diarization-Guided Target-Speaker ASR**|Ruoyu Wang et.al.|[2611.16371](http://arxiv.org/abs/2611.16371)|null|
 |**2026-12-01**|**Exploring Text-to-Speech as a Data Source for Speaker Diarization**|Sofia Kostandian et.al.|[2612.01804](http://arxiv.org/abs/2612.01804)|null|
 |**2026-12-01**|**DLF-EEND: Dynamic Layer Fusion for End-to-End Speaker Diarization**|Bongsu Jung et.al.|[2612.01778](http://arxiv.org/abs/2612.01778)|null|
-|**2026-11-28**|**VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization**|Allen Ng et.al.|[2611.38813](http://arxiv.org/abs/2611.38813)|null|
+|**2026-11-28**|**VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization**|Allen Ng et.al.|[2611.38813](http://arxiv.org/abs/2611.38813)|**[link](https://github.com/nagiflow/voicepalette)**|
 |**2026-11-27**|**Hierarchical Permutation Consistency Learning for Self-Conditioned End-to-End Speaker Diarization**|Bongsu Jung et.al.|[2611.37193](http://arxiv.org/abs/2611.37193)|null|
 |**2026-11-27**|**Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors**|Bongsu Jung et.al.|[2611.37187](http://arxiv.org/abs/2611.37187)|null|
 |**2026-11-24**|**Line-Level Singer Diarization in Multi-Member Pop Songs: A Benchmark, Lead-Vocal Isolation, and Song-Level Decoding**|Allen Ng et.al.|[2611.33247](http://arxiv.org/abs/2611.33247)|null|
@@ -165,7 +166,6 @@
 |**2026-11-16**|**Surprise-Gated Memory for Live Speaker Diarization**|Louis Mouchon et.al.|[2611.20819](http://arxiv.org/abs/2611.20819)|null|
 |**2026-11-14**|**Why Do Low-Activity Speakers Disappear in Speaker Diarization? Decomposing Lost Speakers and What Training-Free Fixes Can Recover**|Fumiaki Yamaguchi et.al.|[2611.19160](http://arxiv.org/abs/2611.19160)|null|
 |**2026-11-13**|**eDIAR: Training-Free Open-Speaker Streaming Diarization for Long Meetings and Large Archives via e-means**|Kyudan Jung et.al.|[2611.18529](http://arxiv.org/abs/2611.18529)|null|
-|**2026-11-12**|**Structured Speaker Conditioning for Diarization-Guided Target-Speaker ASR**|Ruoyu Wang et.al.|[2611.16371](http://arxiv.org/abs/2611.16371)|null|
 |**2026-11-10**|**Off-target posterior mass: A training-free diagnostic for fine-tuning spoken language diarization probes**|Zhuoyan Tao et.al.|[2611.13430](http://arxiv.org/abs/2611.13430)|null|
 |**2026-11-09**|**Nemotron 3 Diarization: Advancing the Accuracy-Efficiency Frontier in Streaming Speaker Diarization**|Ivan Medennikov et.al.|[2611.12246](http://arxiv.org/abs/2611.12246)|null|
 |**2026-11-02**|**Sequence-to-Sequence Refinement for EEND-VC Diarization with a Shared Encoder**|Ruoyu Wang et.al.|[2611.02709](http://arxiv.org/abs/2611.02709)|null|
@@ -216,18 +216,18 @@
 |**2026-02-26**|**Make It Hard to Hear, Easy to Learn: Long-Form Bengali ASR and Speaker Diarization via Extreme Augmentation and Perfect Alignment**|Sanjid Hasan et.al.|[2602.23070](http://arxiv.org/abs/2602.23070)|null|
 |**2026-02-26**|**A Holistic Framework for Robust Bangla ASR and Speaker Diarization with Optimized VAD and CTC Alignment**|Zarif Ishmam et.al.|[2602.22935](http://arxiv.org/abs/2602.22935)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 ## Multi-Talker ASR (Speaker-Attributed ASR)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**Structured Speaker Conditioning for Diarization-Guided Target-Speaker ASR**|Ruoyu Wang et.al.|[2611.16371](http://arxiv.org/abs/2611.16371)|null|
 |**2026-12-15**|**Note to Self: Grounded Entity Memory for Conversational ASR**|Shanil Puri et.al.|[2612.23471](http://arxiv.org/abs/2612.23471)|null|
 |**2026-12-10**|**Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention**|Yushi Wang et.al.|[2612.17066](http://arxiv.org/abs/2612.17066)|null|
 |**2026-11-19**|**Efficient Conversational Multi-Talker ASR with Predicted Speaker-Agnostic Activity Streams**|Xiluo He et.al.|[2611.26796](http://arxiv.org/abs/2611.26796)|null|
 |**2026-11-17**|**Beyond Mimicry: Constrained Exploration with GRPO for Joint Multi-Talker ASR and Diarization under Unknown Speaker Counts**|Yunrui Cai et.al.|[2611.22627](http://arxiv.org/abs/2611.22627)|null|
 |**2026-11-14**|**Low-Latency LLM-Based Streaming Multi-Talker ASR with Verifiable Rewards**|Jing Pan et.al.|[2611.19136](http://arxiv.org/abs/2611.19136)|null|
-|**2026-11-12**|**Structured Speaker Conditioning for Diarization-Guided Target-Speaker ASR**|Ruoyu Wang et.al.|[2611.16371](http://arxiv.org/abs/2611.16371)|null|
 |**2026-11-05**|**DM-ASR: Diarization-aware Multi-speaker ASR with Unified Offline and Online Decoding with Large Language Models**|Li Li et.al.|[2604.22467](http://arxiv.org/abs/2604.22467)|null|
 |**2026-11-03**|**Omnilingual-MsASR: Benchmarking Multimodal, Multilingual, Long-Form Multi-Speaker ASR of Omni Large Language Models**|Yuan Ge et.al.|[2610.29455](http://arxiv.org/abs/2610.29455)|null|
 |**2026-10-26**|**MS-Bench: A Condition-Stratified Multi-Speaker ASR Benchmark**|Chunjiang He et.al.|[2610.25824](http://arxiv.org/abs/2610.25824)|null|
@@ -255,7 +255,7 @@
 |**2025-10-04**|**Scaling Multi-Talker ASR with Speaker-Agnostic Activity Streams**|Xiluo He et.al.|[2510.03630](http://arxiv.org/abs/2510.03630)|null|
 |**2025-09-23**|**LOTUSDIS: A Thai far-field meeting corpus for robust conversational ASR**|Pattara Tipaksorn et.al.|[2509.18722](http://arxiv.org/abs/2509.18722)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 ## Target Speaker Extraction
 
@@ -311,5 +311,5 @@
 |**2026-03-23**|**VorTEX: Various overlap ratio for Target speech EXtraction**|Ro-hoon Oh et.al.|[2603.14803](http://arxiv.org/abs/2603.14803)|null|
 |**2026-03-17**|**HRTF-guided Binaural Target Speaker Extraction with Real-World Validation**|Yoav Ellinson et.al.|[2603.16668](http://arxiv.org/abs/2603.16668)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 

@@ -1,4 +1,4 @@
-> Updated on 2026.12.17
+> Updated on 2026.12.18
 > Usage instructions: [here](./README.md)
 
 > Generated automatically from arXiv. Source: [https://github.com/GnafiY/MSSP-arxiv-daily](https://github.com/GnafiY/MSSP-arxiv-daily)
@@ -65,7 +65,7 @@
 - 2026-12-14, **Comparative Study and Analysis of Language-Queried Audio Source Separation Methods and Metrics**, Julian Miguel von Aspern et.al., Paper: [http://arxiv.org/abs/2612.22063](http://arxiv.org/abs/2612.22063)
 - 2026-12-16, **Adaptive Whitening for Online Independent Vector Analysis in Blind Speech Separation Scenarios**, Idriss Merah et.al., Paper: [http://arxiv.org/abs/2612.26447](http://arxiv.org/abs/2612.26447)
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 ## Speech Enhancement
 
@@ -143,7 +143,7 @@
 - 2026-12-09, **A Wavelet-Domain Multichannel Noise Suppression Framework for Distributed Acoustic Sensing**, Jiawei Luo et.al., Paper: [http://arxiv.org/abs/2612.14498](http://arxiv.org/abs/2612.14498)
 - 2026-12-13, **RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement**, Jiadong Zhao et.al., Paper: [http://arxiv.org/abs/2612.20486](http://arxiv.org/abs/2612.20486)
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 ## Speaker Diarization
 
@@ -198,7 +198,7 @@
 - 2026-11-16, **Surprise-Gated Memory for Live Speaker Diarization**, Louis Mouchon et.al., Paper: [http://arxiv.org/abs/2611.20819](http://arxiv.org/abs/2611.20819)
 - 2026-11-14, **Why Do Low-Activity Speakers Disappear in Speaker Diarization? Decomposing Lost Speakers and What Training-Free Fixes Can Recover**, Fumiaki Yamaguchi et.al., Paper: [http://arxiv.org/abs/2611.19160](http://arxiv.org/abs/2611.19160)
 - 2026-11-13, **eDIAR: Training-Free Open-Speaker Streaming Diarization for Long Meetings and Large Archives via e-means**, Kyudan Jung et.al., Paper: [http://arxiv.org/abs/2611.18529](http://arxiv.org/abs/2611.18529)
-- 2026-11-12, **Structured Speaker Conditioning for Diarization-Guided Target-Speaker ASR**, Ruoyu Wang et.al., Paper: [http://arxiv.org/abs/2611.16371](http://arxiv.org/abs/2611.16371)
+- 2026-12-17, **Structured Speaker Conditioning for Diarization-Guided Target-Speaker ASR**, Ruoyu Wang et.al., Paper: [http://arxiv.org/abs/2611.16371](http://arxiv.org/abs/2611.16371)
 - 2026-11-10, **Off-target posterior mass: A training-free diagnostic for fine-tuning spoken language diarization probes**, Zhuoyan Tao et.al., Paper: [http://arxiv.org/abs/2611.13430](http://arxiv.org/abs/2611.13430)
 - 2026-11-09, **Nemotron 3 Diarization: Advancing the Accuracy-Efficiency Frontier in Streaming Speaker Diarization**, Ivan Medennikov et.al., Paper: [http://arxiv.org/abs/2611.12246](http://arxiv.org/abs/2611.12246)
 - 2026-11-24, **Line-Level Singer Diarization in Multi-Member Pop Songs: A Benchmark, Lead-Vocal Isolation, and Song-Level Decoding**, Allen Ng et.al., Paper: [http://arxiv.org/abs/2611.33247](http://arxiv.org/abs/2611.33247)
@@ -206,9 +206,9 @@
 - 2026-11-27, **Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors**, Bongsu Jung et.al., Paper: [http://arxiv.org/abs/2611.37187](http://arxiv.org/abs/2611.37187)
 - 2026-12-01, **Exploring Text-to-Speech as a Data Source for Speaker Diarization**, Sofia Kostandian et.al., Paper: [http://arxiv.org/abs/2612.01804](http://arxiv.org/abs/2612.01804)
 - 2026-12-01, **DLF-EEND: Dynamic Layer Fusion for End-to-End Speaker Diarization**, Bongsu Jung et.al., Paper: [http://arxiv.org/abs/2612.01778](http://arxiv.org/abs/2612.01778)
-- 2026-11-28, **VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization**, Allen Ng et.al., Paper: [http://arxiv.org/abs/2611.38813](http://arxiv.org/abs/2611.38813)
+- 2026-11-28, **VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization**, Allen Ng et.al., Paper: [http://arxiv.org/abs/2611.38813](http://arxiv.org/abs/2611.38813), Code: **[https://github.com/nagiflow/voicepalette](https://github.com/nagiflow/voicepalette)**
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 ## Multi-Talker ASR (Speaker-Attributed ASR)
 
@@ -240,12 +240,12 @@
 - 2026-11-03, **Omnilingual-MsASR: Benchmarking Multimodal, Multilingual, Long-Form Multi-Speaker ASR of Omni Large Language Models**, Yuan Ge et.al., Paper: [http://arxiv.org/abs/2610.29455](http://arxiv.org/abs/2610.29455)
 - 2026-11-17, **Beyond Mimicry: Constrained Exploration with GRPO for Joint Multi-Talker ASR and Diarization under Unknown Speaker Counts**, Yunrui Cai et.al., Paper: [http://arxiv.org/abs/2611.22627](http://arxiv.org/abs/2611.22627)
 - 2026-11-14, **Low-Latency LLM-Based Streaming Multi-Talker ASR with Verifiable Rewards**, Jing Pan et.al., Paper: [http://arxiv.org/abs/2611.19136](http://arxiv.org/abs/2611.19136)
-- 2026-11-12, **Structured Speaker Conditioning for Diarization-Guided Target-Speaker ASR**, Ruoyu Wang et.al., Paper: [http://arxiv.org/abs/2611.16371](http://arxiv.org/abs/2611.16371)
+- 2026-12-17, **Structured Speaker Conditioning for Diarization-Guided Target-Speaker ASR**, Ruoyu Wang et.al., Paper: [http://arxiv.org/abs/2611.16371](http://arxiv.org/abs/2611.16371)
 - 2026-11-19, **Efficient Conversational Multi-Talker ASR with Predicted Speaker-Agnostic Activity Streams**, Xiluo He et.al., Paper: [http://arxiv.org/abs/2611.26796](http://arxiv.org/abs/2611.26796)
 - 2026-12-10, **Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention**, Yushi Wang et.al., Paper: [http://arxiv.org/abs/2612.17066](http://arxiv.org/abs/2612.17066)
 - 2026-12-15, **Note to Self: Grounded Entity Memory for Conversational ASR**, Shanil Puri et.al., Paper: [http://arxiv.org/abs/2612.23471](http://arxiv.org/abs/2612.23471)
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 ## Target Speaker Extraction
 
@@ -299,5 +299,5 @@
 - 2026-12-15, **Active Listening: Learning to Move for Embodied Target Speech Extraction**, Yuanhang Qian et.al., Paper: [http://arxiv.org/abs/2612.18140](http://arxiv.org/abs/2612.18140)
 - 2026-12-11, **Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment**, Tongtao Ling et.al., Paper: [http://arxiv.org/abs/2612.18019](http://arxiv.org/abs/2612.18019)
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
