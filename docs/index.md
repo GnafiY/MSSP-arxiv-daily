@@ -4,7 +4,7 @@ layout: default
 
 # MSSP Paper Skim
 
-## Updated on 2026.12.18
+## Updated on 2026.12.19
 > Usage instructions: [here](./README.md)
 
 > Generated automatically from arXiv. Source: [https://github.com/GnafiY/MSSP-arxiv-daily](https://github.com/GnafiY/MSSP-arxiv-daily)
@@ -147,7 +147,7 @@ layout: default
 |**2026-12-17**|**Structured Speaker Conditioning for Diarization-Guided Target-Speaker ASR**|Ruoyu Wang et.al.|[2611.16371](http://arxiv.org/abs/2611.16371)|null|
 |**2026-12-01**|**Exploring Text-to-Speech as a Data Source for Speaker Diarization**|Sofia Kostandian et.al.|[2612.01804](http://arxiv.org/abs/2612.01804)|null|
 |**2026-12-01**|**DLF-EEND: Dynamic Layer Fusion for End-to-End Speaker Diarization**|Bongsu Jung et.al.|[2612.01778](http://arxiv.org/abs/2612.01778)|null|
-|**2026-11-28**|**VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization**|Allen Ng et.al.|[2611.38813](http://arxiv.org/abs/2611.38813)|**[link](https://github.com/nagiflow/voicepalette)**|
+|**2026-11-28**|**VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization**|Allen Ng et.al.|[2611.38813](http://arxiv.org/abs/2611.38813)|null|
 |**2026-11-27**|**Hierarchical Permutation Consistency Learning for Self-Conditioned End-to-End Speaker Diarization**|Bongsu Jung et.al.|[2611.37193](http://arxiv.org/abs/2611.37193)|null|
 |**2026-11-27**|**Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors**|Bongsu Jung et.al.|[2611.37187](http://arxiv.org/abs/2611.37187)|null|
 |**2026-11-24**|**Line-Level Singer Diarization in Multi-Member Pop Songs: A Benchmark, Lead-Vocal Isolation, and Song-Level Decoding**|Allen Ng et.al.|[2611.33247](http://arxiv.org/abs/2611.33247)|null|
